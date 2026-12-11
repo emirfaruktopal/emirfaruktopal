@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=emir%40linux%3A~%24+whoami;Junior+Linux+System+Administrator;Junior+Linux+Desktop+App+Developer;Author+of+H%C4%B1zl%C4%B1+Linux+(Kodlab);Aspiring+DevOps+Engineer" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=emir%40linux%3A~%24+whoami;Junior+Linux+System+Administrator;Junior+Linux+Desktop+App+Developer;Author+of+H%C4%B1zl%C4%B1+Linux+(Kodlab);Junior+SysAdmin+%2F+Junior+DevOps" alt="Typing SVG" />
 </p>
 
 ```bash
@@ -10,6 +10,7 @@
  (|     | )       Focus:       Server Hardening, Automation & Containers
 /'\_   _/`\       Goal:        Mid-Level SysAdmin / Junior DevOps
 \___)=(___/       OS:          Ubuntu · Debian · Arch Linux
+                  Education:   Computer Technology (Associate Degree)
                   Hobby:       Web Development (React / Next.js)
                   Book:        Hızlı Linux (Published by Kodlab)
                   Location:    Kayseri, Turkey
@@ -21,14 +22,15 @@
 
 - 🛡️ **Junior Linux System Administrator** with 1+ year of hands-on institutional server administration experience at **Ahi Evran University** — managing Ubuntu/Debian server lifecycles, SSH key-based authentication, **UFW/iptables**, **Fail2ban**, **Docker & Docker Compose**, **Nginx/Apache** with **SSL/TLS**, **Bash/cron** automation, and log analysis (`journalctl`, `syslog`).
 - 🖥️ **Junior Linux Desktop App Developer** building native and cross-platform desktop applications tailored specifically for the Linux ecosystem.
+- 🎓 **Computer Technology** associate degree graduate (**Ahi Evran University**), growing in **Junior Linux System Administration** and **Junior DevOps**.
 - 🌐 **Hobbyist Web Developer** crafting responsive interfaces and modern web apps with **HTML, CSS, JavaScript, React, and Next.js**.
-- 📚 **Author** of ***Hızlı Linux: Linux'a Bir Günde Giriş Yapın*** (published by **Kodlab**) and creator of open-source Linux CLI & sysadmin resources.
+- 📚 **Author** of [***Hızlı Linux: Linux'a Bir Günde Giriş Yapın***](https://www.kodlab.com/hizli-linux-cep-boy) (published by **Kodlab**) and creator of open-source Linux CLI & sysadmin resources.
 
 ---
 
 ### `$ ls -la ~/publications`
 
-#### 📘 [Hızlı Linux — *Linux'a Bir Günde Giriş Yapın*](https://github.com/emirfaruktopal) *(Published by Kodlab)*
+#### 📘 [Hızlı Linux — *Linux'a Bir Günde Giriş Yapın*](https://www.kodlab.com/hizli-linux-cep-boy) *(Published by Kodlab)*
 A beginner-friendly Turkish Linux book and open-source technical guide covering Linux history, distributions, filesystem architecture, CLI fundamentals, server hardening, and companion **Bash** automation scripts for scheduled backups, filesystem health checks, and service monitoring.
 
 ---
