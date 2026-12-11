@@ -58,7 +58,7 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 
 #### Linux Desktop & Automation
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,cpp,gtk,qt,electron,tauri&theme=dark" alt="Desktop and Automation Skills" />
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,gtk,qt,electron,tauri&theme=dark" alt="Desktop and Automation Skills" />
 </p>
 
 #### Web Development *(Hobby)*
