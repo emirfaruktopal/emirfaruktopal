@@ -69,11 +69,6 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 ### `$ htop --github`
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=emirfaruktopal&show_icons=true&theme=tokyonight&hide_border=true" alt="Emir Faruk Topal GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=emirfaruktopal&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=emirfaruktopal&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
@@ -90,10 +85,6 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 ### `$ ping emir`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emirlinux" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-emirlinux-1a1b27?style=for-the-badge&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" />
-  </a>
-  <a href="mailto:topalemirfaruk1@gmail.com">
-    <img src="https://img.shields.io/badge/Email-topalemirfaruk1%40gmail.com-1a1b27?style=for-the-badge&logo=gmail&logoColor=9ece6a" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/emirlinux" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-emirlinux-1a1b27?style=flat-square&labelColor=24283b&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <a href="mailto:topalemirfaruk1@gmail.com"><img src="https://img.shields.io/badge/Email-topalemirfaruk1%40gmail.com-1a1b27?style=flat-square&labelColor=24283b&logo=gmail&logoColor=9ece6a" alt="Email" /></a>
 </p>
