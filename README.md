@@ -85,6 +85,6 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 ### `$ ping emir`
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/emirlinux" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-emirlinux-1a1b27?style=flat-square&labelColor=24283b&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
-  <a href="mailto:topalemirfaruk1@gmail.com"><img src="https://img.shields.io/badge/Email-topalemirfaruk1%40gmail.com-1a1b27?style=flat-square&labelColor=24283b&logo=gmail&logoColor=9ece6a" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/emirlinux" target="_blank"><img height="28" src="https://img.shields.io/badge/LinkedIn-emirlinux-1a1b27?style=flat-square&labelColor=24283b&logo=linkedin&logoColor=7aa2f7" alt="LinkedIn" /></a>
+  <a href="mailto:topalemirfaruk1@gmail.com"><img height="28" src="https://img.shields.io/badge/Email-topalemirfaruk1%40gmail.com-1a1b27?style=flat-square&labelColor=24283b&logo=gmail&logoColor=9ece6a" alt="Email" /></a>
 </p>
