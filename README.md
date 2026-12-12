@@ -13,7 +13,7 @@
    |:_/ |         Role:        Junior Linux System Administrator
   //   \ \        Desktop Dev: Junior Linux Desktop App Developer
  (|     | )       Focus:       Server Hardening, Automation & Containers
-/'\_   _/`\       Goal:        Mid-Level SysAdmin / Junior DevOps
+/`\_   _/`\       Goal:        Mid-Level SysAdmin / Junior DevOps
 \___)=(___/       OS:          Ubuntu · Debian · Arch Linux
                   Education:   Computer Technology (Associate Degree)
                   Hobby:       Web Development (React / Next.js)
@@ -30,13 +30,6 @@
 - 🎓 **Computer Technology** associate degree graduate (**Ahi Evran University**), growing in **Junior Linux System Administration** and **Junior DevOps**.
 - 🌐 **Hobbyist Web Developer** crafting responsive interfaces and modern web apps with **HTML, CSS, JavaScript, React, and Next.js**.
 - 📚 **Author** of [***Hızlı Linux: Linux'a Bir Günde Giriş Yapın***](https://www.kodlab.com/hizli-linux-cep-boy) (published by **Kodlab**) and creator of open-source Linux CLI & sysadmin resources.
-
----
-
-### `$ ls -la ~/projects`
-
-#### ♟️ [termate](https://github.com/emirfaruktopal/termate) — *Rust Terminal Chess Client & Variant Arena*
-A single-binary open-source terminal chess client written in **Rust** (`ratatui` + `tachyonfx`) featuring a built-in AI engine, 8 game modes (Classic, Chess960, Eclipse fog-of-war, Atomic, Duck Chess, Kung-Fu, Protocol Run, Blindfold), compile-wait tactical puzzles (`termate wrap`), procedural audio, and encrypted peer-to-peer multiplayer over QUIC (`iroh`). Available for Linux, macOS, and Windows under the MIT License.
 
 ---
 
