@@ -2,6 +2,11 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=emir%40linux%3A~%24+whoami;Junior+Linux+System+Administrator;Junior+Linux+Desktop+App+Developer;Author+of+H%C4%B1zl%C4%B1+Linux+(Kodlab);Junior+SysAdmin+%2F+Junior+DevOps" alt="Typing SVG" />
 </p>
 
+<h1 align="center">Emir Faruk Topal</h1>
+<p align="center">
+  <strong>Junior Linux System Administrator</strong> &amp; <strong>Junior Linux Desktop App Developer</strong> from Kayseri, Turkey — building open-source Linux tools in Rust, Bash, and Python, author of <em>Hızlı Linux</em> (Kodlab).
+</p>
+
 ```bash
     .--.          emir@topal
    |o_o |         ----------
@@ -28,6 +33,13 @@
 
 ---
 
+### `$ ls -la ~/projects`
+
+#### ♟️ [termate](https://github.com/emirfaruktopal/termate) — *Rust Terminal Chess Client & Variant Arena*
+A single-binary open-source terminal chess client written in **Rust** (`ratatui` + `tachyonfx`) featuring a built-in AI engine, 8 game modes (Classic, Chess960, Eclipse fog-of-war, Atomic, Duck Chess, Kung-Fu, Protocol Run, Blindfold), compile-wait tactical puzzles (`termate wrap`), procedural audio, and encrypted peer-to-peer multiplayer over QUIC (`iroh`). Available for Linux, macOS, and Windows under the MIT License.
+
+---
+
 ### `$ ls -la ~/publications`
 
 #### 📘 [Hızlı Linux — *Linux'a Bir Günde Giriş Yapın*](https://www.kodlab.com/hizli-linux-cep-boy) *(Published by Kodlab)*
@@ -39,7 +51,7 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 
 #### Systems, Servers & Virtualization
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,bash,docker,nginx,git,github&theme=dark" alt="Systems and Server Skills" />
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,debian,arch,bash,docker,nginx,git,github&theme=dark" alt="Linux, Ubuntu, Debian, Arch Linux, Bash, Docker, Nginx, Git, GitHub" />
 </p>
 
 <p align="left">
@@ -58,12 +70,12 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 
 #### Linux Desktop & Automation
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,py,cpp,gtk,qt,electron,tauri&theme=dark" alt="Desktop and Automation Skills" />
+  <img src="https://skillicons.dev/icons?i=rust,py,cpp,gtk,qt,electron,tauri&theme=dark" alt="Rust, Python, C++, GTK, Qt, Electron, Tauri" />
 </p>
 
 #### Web Development *(Hobby)*
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark" alt="Web Development Skills" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,nextjs&theme=dark" alt="HTML5, CSS3, JavaScript, React, Next.js" />
 </p>
 
 ---
@@ -89,4 +101,10 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 <p align="center">
   <a href="https://www.linkedin.com/in/emirlinux" target="_blank"><img src="assets/linkedin.svg" alt="LinkedIn: emirlinux" /></a>
   <a href="mailto:topalemirfaruk1@gmail.com"><img src="assets/email.svg" alt="Email: topalemirfaruk1@gmail.com" /></a>
+</p>
+
+<p align="center">
+  <a href="https://emirfaruktopal.github.io">Portfolio</a> ·
+  <a href="https://www.patreon.com/emirfaruktopal">Patreon</a> ·
+  <a href="https://github.com/sponsors/emirfaruktopal">GitHub Sponsors</a>
 </p>
