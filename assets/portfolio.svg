@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="28" viewBox="0 0 282 28" role="img" aria-label="Portfolio: emirfaruktopal.github.io">
+  <title>Portfolio: emirfaruktopal.github.io</title>
+  <g shape-rendering="crispEdges">
+    <rect width="96" height="28" fill="#24283b"/>
+    <rect x="96" width="186" height="28" fill="#1a1b27"/>
+  </g>
+  <g transform="translate(10, 7) scale(0.5833)" fill="#7aa2f7">
+    <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm6.93 6h-2.95a15.65 15.65 0 0 0-1.38-3.56A8.03 8.03 0 0 1 18.93 8zM12 4.04c.83 1.2 1.48 2.53 1.91 3.96h-3.82c.43-1.43 1.08-2.76 1.91-3.96zM4.26 14a7.82 7.82 0 0 1 0-4h3.38a16.52 16.52 0 0 0-.14 2c0 .68.05 1.35.14 2H4.26zm.81 2h2.95a15.65 15.65 0 0 0 1.38 3.56A8.03 8.03 0 0 1 5.07 16zm2.95-8H5.07a8.03 8.03 0 0 1 4.33-3.56A15.65 15.65 0 0 0 8.02 8zM12 19.96c-.83-1.2-1.48-2.53-1.91-3.96h3.82c-.43 1.43-1.08 2.76-1.91 3.96zM14.34 14H9.66a14.7 14.7 0 0 1-.16-2c0-.68.06-1.35.16-2h4.68c.1.65.16 1.32.16 2s-.06 1.35-.16 2zm.26 5.56A15.65 15.65 0 0 0 15.98 16h2.95a8.03 8.03 0 0 1-4.33 3.56zM16.36 14c.09-.65.14-1.32.14-2s-.05-1.35-.14-2h3.38a7.82 7.82 0 0 1 0 4h-3.38z"/>
+  </g>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11.5" text-rendering="geometricPrecision">
+    <text x="31" y="18" fill="#c0caf5">Portfolio</text>
+    <text x="189" y="18" text-anchor="middle" fill="#ffffff" font-weight="bold">emirfaruktopal.github.io</text>
+  </g>
+</svg>
