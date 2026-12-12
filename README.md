@@ -104,7 +104,7 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 </p>
 
 <p align="center">
-  <a href="https://emirfaruktopal.github.io">Portfolio</a> ·
-  <a href="https://www.patreon.com/emirfaruktopal">Patreon</a> ·
-  <a href="https://github.com/sponsors/emirfaruktopal">GitHub Sponsors</a>
+  <a href="https://emirfaruktopal.github.io" target="_blank"><img src="assets/portfolio.svg" alt="Portfolio: emirfaruktopal.github.io" /></a>
+  <a href="https://www.patreon.com/emirfaruktopal" target="_blank"><img src="assets/patreon.svg" alt="Patreon: emirfaruktopal" /></a>
+  <a href="https://github.com/sponsors/emirfaruktopal" target="_blank"><img src="assets/sponsors.svg" alt="GitHub Sponsors: emirfaruktopal" /></a>
 </p>
