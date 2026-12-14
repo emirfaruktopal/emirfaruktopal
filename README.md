@@ -7,6 +7,10 @@
   <strong>Junior Linux System Administrator</strong> &amp; <strong>Junior Linux Desktop App Developer</strong> from Kayseri, Turkey — building open-source Linux tools in Rust, Bash, and Python, author of <em>Hızlı Linux</em> (Kodlab).
 </p>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=emirfaruktopal&label=Profile+views&color=7aa2f7&style=flat" alt="Profile views" />
+</p>
+
 ```bash
     .--.          emir@topal
    |o_o |         ----------
