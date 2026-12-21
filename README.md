@@ -1,8 +1,3 @@
-<!-- 🎄 New Year 2027 -->
-<p align="center">
-  <img src="assets/new-year-banner.svg" alt="Mutlu Yıllar 2027 — Happy New Year" width="100%" />
-</p>
-
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1200&color=7AA2F7&center=true&vCenter=true&width=560&lines=emir%40linux%3A~%24+whoami;Junior+Linux+System+Administrator;Junior+Linux+Desktop+App+Developer;Author+of+H%C4%B1zl%C4%B1+Linux+(Kodlab);Junior+SysAdmin+%2F+Junior+DevOps" alt="Typing SVG" />
 </p>
@@ -109,8 +104,4 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
   <a href="https://emirfaruktopal.github.io" target="_blank"><img src="assets/portfolio.svg" alt="Portfolio: emirfaruktopal.github.io" /></a>
   <a href="https://www.patreon.com/emirfaruktopal" target="_blank"><img src="assets/patreon.svg" alt="Patreon: emirfaruktopal" /></a>
   <a href="https://github.com/sponsors/emirfaruktopal" target="_blank"><img src="assets/sponsors.svg" alt="GitHub Sponsors: emirfaruktopal" /></a>
-</p>
-
-<p align="center">
-  <img src="assets/new-year-footer.svg" alt="Yeni yılda bol uptime, sıfır kernel panic!" width="100%" />
 </p>
