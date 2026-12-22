@@ -33,6 +33,14 @@
 
 ---
 
+### `$ ls ~/projects`
+
+- 🎡 [**whirl**](https://github.com/emirfaruktopal/whirl) — Radial file converter for Linux. Select files in any file manager, tap Shift, and pick from 40+ formats. Runs locally on Wayland and X11. *(Python, Qt)* · [Website](https://whirlweb.vercel.app/)
+- ♟️ [**termate**](https://github.com/emirfaruktopal/termate) — Terminal chess client with 8 game modes, built-in AI, and encrypted peer-to-peer multiplayer. *(Rust)*
+- 🛠️ [**syskit**](https://github.com/emirfaruktopal/syskit) — Linux server toolkit and terminal dashboard: disk, network, services, logs, updates, and a security audit in one command. *(Rust)*
+
+---
+
 ### `$ ls -la ~/publications`
 
 #### 📘 [Hızlı Linux — *Linux'a Bir Günde Giriş Yapın*](https://www.kodlab.com/hizli-linux-cep-boy) *(Published by Kodlab)*
