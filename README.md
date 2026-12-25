@@ -72,10 +72,7 @@ A beginner-friendly Turkish Linux book and open-source technical guide covering 
 #### Linux Desktop & Automation
 <p align="left">
   <img src="https://skillicons.dev/icons?i=rust,py,cpp,gtk,qt,electron,tauri&theme=dark" alt="Rust, Python, C++, GTK, Qt, Electron, Tauri" />
-</p>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Groovy-1a1b27?style=for-the-badge&logo=apachegroovy&logoColor=7aa2f7" alt="Groovy" />
+  <img src="assets/groovy.svg" height="48" alt="Groovy" />
 </p>
 
 #### Web Development *(Hobby)*
