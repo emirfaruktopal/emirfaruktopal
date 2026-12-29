@@ -38,8 +38,8 @@
 - 🎡 [**whirl**](https://github.com/emirfaruktopal/whirl) — Radial file converter for Linux. Select files in any file manager, tap Shift, and pick from 40+ formats. Runs locally on Wayland and X11. *(Python, Qt)* · [Website](https://whirlweb.vercel.app/)
 - ⚡ [**rustgroovy**](https://github.com/emirfaruktopal/rustgroovy) — Groovy interpreter that runs scripts without a JVM, as a single binary covering a large subset of the language. *(Rust)* · [Website](https://rustgroovy.vercel.app/)
 - 🚀 [**push-to-pod**](https://github.com/emirfaruktopal/push-to-pod) — GitOps delivery from `git push` to a three-node k3s cluster with GitHub Actions and Argo CD, monitored with Prometheus and Grafana. *(Go, Kubernetes)*
-- ♟️ [**termate**](https://github.com/emirfaruktopal/termate) — Terminal chess client with 8 game modes, built-in AI, and encrypted peer-to-peer multiplayer. *(Rust)*
 - 🛠️ [**syskit**](https://github.com/emirfaruktopal/syskit) — Linux server toolkit and terminal dashboard: disk, network, services, logs, updates, and a security audit in one command. *(Rust)*
+- ♟️ [**termate**](https://github.com/emirfaruktopal/termate) — Terminal chess client with 8 game modes, built-in AI, and encrypted peer-to-peer multiplayer. *(Rust)*
 
 ---
 
